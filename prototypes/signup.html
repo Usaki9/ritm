@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Прототип - Запись | Ритм жизни</title>
+    <link rel="icon" href="../public/media/4.png">
+    <link rel="stylesheet" href="../public/style.css">
+    <script src="../public/script.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+    <a class="brand" href="index.html"><img src="../public/media/5.png" alt="">Ритм жизни</a>
+    <nav>
+                    <a href="index.html" >Главная</a>
+                    <a href="directions.html" >Направления</a>
+                    <a href="signup.html" aria-current="page">Запись</a>
+            </nav>
+</header>
+<main class="wrap section signup">
+    <form  id="signup" novalidate>
+        <h1>Запись на пробное занятие</h1>
+                <label>ФИО
+            <input name="full_name" autocomplete="name" required value="">
+        </label>
+        <small id="full_name-error"></small>
+        <label>Телефон
+            <input name="phone" type="tel" required placeholder="+7(XXX)-XXX-XX-XX" value="">
+        </label>
+        <small id="phone-error"></small>
+        <label>Электронная почта
+            <input name="email" type="email" required placeholder="name@example.com" value="">
+        </label>
+        <small id="email-error"></small>
+        <label>Направление
+            <select name="direction" required>
+                <option value="">Выберите направление</option>
+                                    <option value="1" >Аргентинское танго</option>
+                                    <option value="2" >Латина</option>
+                                    <option value="3" >Фокстрот</option>
+                                    <option value="4" >Венский вальс</option>
+                            </select>
+        </label>
+        <small id="direction-error"></small>
+        <label class="agree">
+            <input type="checkbox" name="consent" value="1" required >
+            Согласен с политикой школы
+        </label>
+        <small id="consent-error"></small>
+        <button class="button">Записаться</button>
+    </form>
+    <img src="../public/media/10.jpg" alt="Групповое занятие в школе танцев">
+</main>
+<footer>
+    <div class="wrap">
+        <img src="../public/media/7.png" alt="Школа танцев">
+        <span>г. Барнаул, ул. Молодёжная, 12</span>
+        <a href="tel:+73852000000">+7(385)-200-00-00</a>
+        <a href="mailto:ritm@example.com">ritm@example.com</a>
+    </div>
+</footer>
+<script>
+    window.addEventListener('submit', function(event) {
+        event.preventDefault();
+        if (event.target.querySelector('[aria-invalid="true"]')) return;
+        event.target.reset();
+        alert('Прототип формы. Данные не сохраняются.');
+    });
+</script>
+</body>
+</html>

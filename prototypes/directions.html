@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Прототип - Направления | Ритм жизни</title>
+    <link rel="icon" href="../public/media/4.png">
+    <link rel="stylesheet" href="../public/style.css">
+    <script src="../public/script.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+    <a class="brand" href="index.html"><img src="../public/media/5.png" alt="">Ритм жизни</a>
+    <nav>
+                    <a href="index.html" >Главная</a>
+                    <a href="directions.html" aria-current="page">Направления</a>
+                    <a href="signup.html" >Запись</a>
+            </nav>
+</header>
+<main class="wrap section">
+    <h1>Направления</h1>
+    <div class="courses">
+                    <article>
+                <img src="../public/media/11.png" alt="Аргентинское танго">
+                <h3>Аргентинское танго</h3>
+                <b>от 800 руб. за занятие</b>
+                <p>Аргентинское танго - это квинтэссенция страсти. Мало найдется танцев, которые так же сближают партнеров, как этот. Уже аргентинское танго покоряет сердца танцоров, которые преданно и навсегда влюбляются в эти движения и эмоции, и зрителей, которым передается волна куража со сцены.</p>
+            </article>
+                    <article>
+                <img src="../public/media/1.jpg" alt="Латина">
+                <h3>Латина</h3>
+                <b>от 625 руб. за занятие</b>
+                <p>Латина - это микс различных танцев, таких как бачата, сальса, мамбо, ча-ча-ча, румба и так далее. Обычно под латиной подразумевается парное исполнение, однако есть и такое направление, как соло-латина, где танцор выступает в одиночестве.</p>
+            </article>
+                    <article>
+                <img src="../public/media/9.jpg" alt="Фокстрот">
+                <h3>Фокстрот</h3>
+                <b>от 300 руб. за занятие</b>
+                <p>Фокстрот - очень романтичный парный танец, входящий в европейскую спортивную бальную программу. Он отличается плавностью и мягкостью движений, их свободой и маневренностью. Увидев фокстрот однажды, в него нельзя не влюбиться.</p>
+            </article>
+                    <article>
+                <img src="../public/media/2.jpg" alt="Венский вальс">
+                <h3>Венский вальс</h3>
+                <b>от 900 руб. за занятие</b>
+                <p>Венский вальс является слегка ускоренной разновидностью классического (английского) медленного вальса. Его отличительная черта - напор, особенно выраженный в движении первого такта.</p>
+            </article>
+            </div>
+    <section id="calculator">
+        <h2>Абонемент на месяц</h2>
+        <div class="fields">
+            <label>Направление
+                <select id="dance">
+                                            <option data-beginner="800" data-basic="900" data-advanced="1000">Аргентинское танго</option>
+                                            <option data-beginner="625" data-basic="700" data-advanced="780">Латина</option>
+                                            <option data-beginner="400" data-basic="480" data-advanced="600">Фокстрот</option>
+                                            <option data-beginner="900" data-basic="950" data-advanced="1200">Венский вальс</option>
+                                    </select>
+            </label>
+            <label>Количество занятий
+                <select id="count">
+                                            <option>6</option>
+                                            <option>7</option>
+                                            <option>8</option>
+                                            <option>9</option>
+                                            <option>10</option>
+                                            <option>11</option>
+                                            <option>12</option>
+                                            <option>13</option>
+                                            <option>14</option>
+                                    </select>
+            </label>
+            <label>Уровень подготовки
+                <select id="level">
+                    <option value="beginner">Начальный</option>
+                    <option value="basic">Базовый</option>
+                    <option value="advanced">Продвинутый</option>
+                </select>
+            </label>
+        </div>
+        <p id="hint"></p>
+        <strong>Примерная стоимость - <output id="total"></output></strong>
+    </section>
+</main>
+<footer>
+    <div class="wrap">
+        <img src="../public/media/7.png" alt="Школа танцев">
+        <span>г. Барнаул, ул. Молодёжная, 12</span>
+        <a href="tel:+73852000000">+7(385)-200-00-00</a>
+        <a href="mailto:ritm@example.com">ritm@example.com</a>
+    </div>
+</footer>
+</body>
+</html>
